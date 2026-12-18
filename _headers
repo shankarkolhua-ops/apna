@@ -1,0 +1,11 @@
+# Security headers for every page on the site. Netlify reads this file from the folder you deploy.
+# None of these block the page's own inline CSS/JS or the jsDelivr fonts.
+# When the app's AI mock interviews run on this domain, change camera=() and microphone=() to camera=(self) and microphone=(self).
+/*
+  Content-Security-Policy: frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none'; upgrade-insecure-requests
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Cross-Origin-Opener-Policy: same-origin-allow-popups
+  Strict-Transport-Security: max-age=31536000
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), usb=()
